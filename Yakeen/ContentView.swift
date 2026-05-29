@@ -7,13 +7,19 @@ struct ContentView: View {
                 .tabItem {
                     Label("Counter", systemImage: "circle.dotted.circle")
                 }
-                .accessibilityLabel("Counter tab")
+                .accessibilityLabel(String(localized: "Counter tab"))
 
             HistoryView()
                 .tabItem {
                     Label("History", systemImage: "list.bullet.rectangle")
                 }
-                .accessibilityLabel("History tab")
+                .accessibilityLabel(String(localized: "History tab"))
+
+            SettingsView()
+                .tabItem {
+                    Label("Settings", systemImage: "gearshape.fill")
+                }
+                .accessibilityLabel(String(localized: "Settings tab"))
         }
     }
 }

@@ -1,0 +1,62 @@
+/* Tab Items */
+"Counter" = "العداد";
+"History" = "السجل";
+"Settings" = "الإعدادات";
+"Counter tab" = "تبويب العداد";
+"History tab" = "تبويب السجل";
+"Settings tab" = "تبويب الإعدادات";
+
+/* SetupView */
+"Yakeen" = "يقين";
+"Set Target Count" = "حدد العدد المستهدف";
+"How many repetitions would you like to count?" = "كم مرة تريد أن تعد؟";
+"Start" = "ابدأ";
+"Target dhikr count" = "عدد الذكر المستهدف";
+"Enter the number of repetitions you want to complete" = "أدخل عدد التكرارات التي تريد إتمامها";
+"Empty" = "فارغ";
+"Start dhikr counter" = "بدء عداد الذكر";
+"Starts a counter with a target of %lld repetitions" = "يبدأ عداداً بهدف %lld تكرار";
+"Enter a target count greater than zero to enable this button" = "أدخل عدداً أكبر من صفر لتفعيل هذا الزر";
+
+/* CounterView */
+"Dhikr counter. %lld of %lld." = "عداد الذكر. %lld من %lld.";
+"Double tap to count one repetition" = "انقر مرتين لعد تكرار واحد";
+"Close" = "إغلاق";
+"Returns to setup screen without saving" = "يعود إلى شاشة الإعداد دون حفظ";
+"of %lld" = "من %lld";
+"Tap anywhere to count" = "اضغط في أي مكان للعد";
+"Completed!" = "اكتمل!";
+"%lld repetitions" = "%lld تكرار";
+"Dhikr completed. %lld repetitions." = "اكتمل الذكر. %lld تكرار.";
+"Great Job!" = "أحسنت!";
+"You completed %lld repetitions.\nName this dhikr to save it to your history." = "أكملت %lld تكرار.\nسم هذا الذكر لحفظه في سجلك.";
+"e.g. SubhanAllah, Alhamdulillah…" = "مثل: سبحان الله، الحمد لله...";
+"Dhikr name" = "اسم الذكر";
+"Enter the Arabic name or description of the dhikr you just completed" = "أدخل اسم الذكر أو وصفه";
+"Save to History" = "حفظ في السجل";
+"Save to history" = "حفظ في السجل";
+"Saves %@ with %lld repetitions" = "يحفظ %@ مع %lld تكرار";
+"this dhikr" = "هذا الذكر";
+"Skip" = "تخطي";
+"Skip saving" = "تخطي الحفظ";
+"Closes without adding an entry to history" = "يغلق دون إضافة إدخال إلى السجل";
+"Save Dhikr" = "حفظ الذكر";
+
+/* HistoryView */
+"Delete" = "حذف";
+"Delete %@" = "حذف %@";
+"Removes this entry from history permanently" = "يحذف هذا الإدخال من السجل بشكل نهائي";
+"Dhikr history list" = "قائمة سجل الذكر";
+"reps" = "تكرار";
+"%@ deleted" = "تم حذف %@";
+"No History Yet" = "لا سجل بعد";
+"Complete a dhikr session and save it\nto see your entries here." = "أكمل جلسة ذكر واحفظها\nلرؤية إدخالاتك هنا.";
+"No history yet. Complete a dhikr session and save it to see your entries here." = "لا سجل بعد. أكمل جلسة ذكر واحفظها لرؤية إدخالاتك هنا.";
+"Swipe left to reveal the delete button" = "اسحب لليسار لإظهار زر الحذف";
+"%@, %lld repetitions, %@" = "%@، %lld تكرار، %@";
+
+/* SettingsView */
+"Mute Audio Effects" = "كتم مؤثرات الصوت";
+"Audio" = "الصوت";
+"Audio effects are muted. Toggle to unmute." = "مؤثرات الصوت مكتومة. انقر للتشغيل.";
+"Audio effects are active. Toggle to mute." = "مؤثرات الصوت نشطة. انقر للكتم.";

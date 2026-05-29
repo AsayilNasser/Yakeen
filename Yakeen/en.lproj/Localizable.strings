@@ -1,0 +1,62 @@
+/* Tab Items */
+"Counter" = "Counter";
+"History" = "History";
+"Settings" = "Settings";
+"Counter tab" = "Counter tab";
+"History tab" = "History tab";
+"Settings tab" = "Settings tab";
+
+/* SetupView */
+"Yakeen" = "Yakeen";
+"Set Target Count" = "Set Target Count";
+"How many repetitions would you like to count?" = "How many repetitions would you like to count?";
+"Start" = "Start";
+"Target dhikr count" = "Target dhikr count";
+"Enter the number of repetitions you want to complete" = "Enter the number of repetitions you want to complete";
+"Empty" = "Empty";
+"Start dhikr counter" = "Start dhikr counter";
+"Starts a counter with a target of %lld repetitions" = "Starts a counter with a target of %lld repetitions";
+"Enter a target count greater than zero to enable this button" = "Enter a target count greater than zero to enable this button";
+
+/* CounterView */
+"Dhikr counter. %lld of %lld." = "Dhikr counter. %lld of %lld.";
+"Double tap to count one repetition" = "Double tap to count one repetition";
+"Close" = "Close";
+"Returns to setup screen without saving" = "Returns to setup screen without saving";
+"of %lld" = "of %lld";
+"Tap anywhere to count" = "Tap anywhere to count";
+"Completed!" = "Completed!";
+"%lld repetitions" = "%lld repetitions";
+"Dhikr completed. %lld repetitions." = "Dhikr completed. %lld repetitions.";
+"Great Job!" = "Great Job!";
+"You completed %lld repetitions.\nName this dhikr to save it to your history." = "You completed %lld repetitions.\nName this dhikr to save it to your history.";
+"e.g. SubhanAllah, Alhamdulillah…" = "e.g. SubhanAllah, Alhamdulillah…";
+"Dhikr name" = "Dhikr name";
+"Enter the Arabic name or description of the dhikr you just completed" = "Enter the Arabic name or description of the dhikr you just completed";
+"Save to History" = "Save to History";
+"Save to history" = "Save to history";
+"Saves %@ with %lld repetitions" = "Saves %@ with %lld repetitions";
+"this dhikr" = "this dhikr";
+"Skip" = "Skip";
+"Skip saving" = "Skip saving";
+"Closes without adding an entry to history" = "Closes without adding an entry to history";
+"Save Dhikr" = "Save Dhikr";
+
+/* HistoryView */
+"Delete" = "Delete";
+"Delete %@" = "Delete %@";
+"Removes this entry from history permanently" = "Removes this entry from history permanently";
+"Dhikr history list" = "Dhikr history list";
+"reps" = "reps";
+"%@ deleted" = "%@ deleted";
+"No History Yet" = "No History Yet";
+"Complete a dhikr session and save it\nto see your entries here." = "Complete a dhikr session and save it\nto see your entries here.";
+"No history yet. Complete a dhikr session and save it to see your entries here." = "No history yet. Complete a dhikr session and save it to see your entries here.";
+"Swipe left to reveal the delete button" = "Swipe left to reveal the delete button";
+"%@, %lld repetitions, %@" = "%@, %lld repetitions, %@";
+
+/* SettingsView */
+"Mute Audio Effects" = "Mute Audio Effects";
+"Audio" = "Audio";
+"Audio effects are muted. Toggle to unmute." = "Audio effects are muted. Toggle to unmute.";
+"Audio effects are active. Toggle to mute." = "Audio effects are active. Toggle to mute.";

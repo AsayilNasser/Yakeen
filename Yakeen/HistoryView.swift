@@ -33,12 +33,12 @@ struct HistoryView: View {
                             Label("Delete", systemImage: "trash")
                         }
                         .accessibilityLabel("Delete \(entry.name)")
-                        .accessibilityHint("Removes this entry from history permanently")
+                        .accessibilityHint(String(localized: "Removes this entry from history permanently"))
                     }
             }
         }
         .listStyle(.insetGrouped)
-        .accessibilityLabel("Dhikr history list")
+        .accessibilityLabel(String(localized: "Dhikr history list"))
     }
 
     @ViewBuilder
@@ -68,10 +68,14 @@ struct HistoryView: View {
             }
         }
         .padding(.vertical, 6)
-        // Combine into a single VoiceOver element with a clear spoken description
         .accessibilityElement(children: .ignore)
-        .accessibilityLabel("\(entry.name), \(entry.count) repetitions, \(entry.date.formatted(date: .long, time: .shortened))")
-        .accessibilityHint("Swipe left to reveal the delete button")
+        .accessibilityLabel(
+            String(format: String(localized: "%@, %lld repetitions, %@"),
+                entry.name,
+                Int64(entry.count),
+                entry.date.formatted(date: .long, time: .shortened))
+        )
+        .accessibilityHint(String(localized: "Swipe left to reveal the delete button"))
     }
 
     // MARK: - Empty state
@@ -93,17 +97,18 @@ struct HistoryView: View {
                 .padding(.horizontal, 40)
         }
         .accessibilityElement(children: .combine)
-        .accessibilityLabel("No history yet. Complete a dhikr session and save it to see your entries here.")
+        .accessibilityLabel(String(localized: "No history yet. Complete a dhikr session and save it to see your entries here."))
     }
 
     // MARK: - Actions
 
     private func deleteEntry(_ entry: DhikrEntry) {
+        let name = entry.name
         modelContext.delete(entry)
         try? modelContext.save()
         UIAccessibility.post(
             notification: .announcement,
-            argument: "\(entry.name) deleted"
+            argument: String(format: String(localized: "%@ deleted"), name)
         )
     }
 }

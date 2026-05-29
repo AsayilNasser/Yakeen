@@ -39,9 +39,9 @@ struct SetupView: View {
                         .padding(.horizontal, 24)
                         .background(Color(.secondarySystemBackground), in: RoundedRectangle(cornerRadius: 20))
                         .padding(.horizontal, 48)
-                        .accessibilityLabel("Target dhikr count")
-                        .accessibilityHint("Enter the number of repetitions you want to complete")
-                        .accessibilityValue(targetText.isEmpty ? "Empty" : targetText)
+                        .accessibilityLabel(String(localized: "Target dhikr count"))
+                        .accessibilityHint(String(localized: "Enter the number of repetitions you want to complete"))
+                        .accessibilityValue(targetText.isEmpty ? String(localized: "Empty") : targetText)
                 }
 
                 Spacer()
@@ -61,10 +61,12 @@ struct SetupView: View {
                 .disabled(!isValid)
                 .padding(.horizontal, 32)
                 .padding(.bottom, 40)
-                .accessibilityLabel("Start dhikr counter")
-                .accessibilityHint(isValid
-                    ? "Starts a counter with a target of \(target) repetitions"
-                    : "Enter a target count greater than zero to enable this button")
+                .accessibilityLabel(String(localized: "Start dhikr counter"))
+                .accessibilityHint(
+                    isValid
+                        ? String(format: String(localized: "Starts a counter with a target of %lld repetitions"), target)
+                        : String(localized: "Enter a target count greater than zero to enable this button")
+                )
             }
             .navigationTitle("Yakeen")
             .fullScreenCover(isPresented: $showCounter) {

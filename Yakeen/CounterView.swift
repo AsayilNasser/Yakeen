@@ -7,6 +7,8 @@ struct CounterView: View {
     @Environment(\.modelContext) private var modelContext
     @Environment(\.dismiss) private var dismiss
 
+    @AppStorage("audioMuted") private var isMuted = false
+
     @State private var count = 0
     @State private var isCompleted = false
     @State private var showSaveSheet = false
@@ -22,17 +24,18 @@ struct CounterView: View {
             }
         }
         .sheet(isPresented: $showSaveSheet, onDismiss: {
-            // If sheet closed without explicit save action, still dismiss counter
-            if !isSaving {
-                dismiss()
-            }
+            if !isSaving { dismiss() }
         }) {
             saveSheet
         }
         .onChange(of: isCompleted) { _, completed in
             guard completed else { return }
-            AudioManager.shared.playCompletion()
-            HapticManager.notification(.success)
+            if isMuted {
+                HapticManager.shared.playLongCompletion()
+            } else {
+                AudioManager.shared.playCompletion()
+                HapticManager.notification(.success)
+            }
             DispatchQueue.main.asyncAfter(deadline: .now() + 0.7) {
                 showSaveSheet = true
             }
@@ -43,19 +46,16 @@ struct CounterView: View {
 
     private var countingScreen: some View {
         ZStack {
-            // Full-screen tap area — the entire background is one big button
             Button(action: registerTap) {
                 Color(.systemBackground)
                     .ignoresSafeArea()
             }
             .buttonStyle(.plain)
-            .accessibilityLabel("Dhikr counter. \(count) of \(target).")
-            .accessibilityHint("Double tap to count one repetition")
+            .accessibilityLabel(String(format: String(localized: "Dhikr counter. %lld of %lld."), count, target))
+            .accessibilityHint(String(localized: "Double tap to count one repetition"))
             .accessibilityAddTraits(.updatesFrequently)
 
-            // Overlaid UI — not interactive (pass touches through to the button)
             VStack {
-                // Close button row
                 HStack {
                     Button {
                         dismiss()
@@ -66,8 +66,8 @@ struct CounterView: View {
                             .foregroundStyle(.secondary)
                     }
                     .padding(20)
-                    .accessibilityLabel("Close")
-                    .accessibilityHint("Returns to setup screen without saving")
+                    .accessibilityLabel(String(localized: "Close"))
+                    .accessibilityHint(String(localized: "Returns to setup screen without saving"))
 
                     Spacer()
                 }
@@ -104,7 +104,6 @@ struct CounterView: View {
                     .padding(.top, 8)
                     .accessibilityHidden(true)
                 }
-                // These visuals must not intercept touches from the full-screen button
                 .allowsHitTesting(false)
                 .accessibilityHidden(true)
 
@@ -141,7 +140,7 @@ struct CounterView: View {
                     .foregroundStyle(.secondary)
             }
             .accessibilityElement(children: .ignore)
-            .accessibilityLabel("Dhikr completed. \(target) repetitions.")
+            .accessibilityLabel(String(format: String(localized: "Dhikr completed. %lld repetitions."), target))
         }
     }
 
@@ -173,8 +172,8 @@ struct CounterView: View {
                         .textFieldStyle(.roundedBorder)
                         .submitLabel(.done)
                         .padding(.horizontal)
-                        .accessibilityLabel("Dhikr name")
-                        .accessibilityHint("Enter the Arabic name or description of the dhikr you just completed")
+                        .accessibilityLabel(String(localized: "Dhikr name"))
+                        .accessibilityHint(String(localized: "Enter the Arabic name or description of the dhikr you just completed"))
 
                     VStack(spacing: 12) {
                         Button {
@@ -193,8 +192,13 @@ struct CounterView: View {
                                 )
                         }
                         .disabled(dhikrName.trimmingCharacters(in: .whitespaces).isEmpty)
-                        .accessibilityLabel("Save to history")
-                        .accessibilityHint("Saves \(dhikrName.isEmpty ? "this dhikr" : dhikrName) with \(target) repetitions")
+                        .accessibilityLabel(String(localized: "Save to history"))
+                        .accessibilityHint({
+                            let name = dhikrName.isEmpty
+                                ? String(localized: "this dhikr")
+                                : dhikrName
+                            return String(format: String(localized: "Saves %@ with %lld repetitions"), name, Int64(target))
+                        }())
 
                         Button {
                             showSaveSheet = false
@@ -206,8 +210,8 @@ struct CounterView: View {
                                 .frame(maxWidth: .infinity)
                                 .padding(.vertical, 16)
                         }
-                        .accessibilityLabel("Skip saving")
-                        .accessibilityHint("Closes without adding an entry to history")
+                        .accessibilityLabel(String(localized: "Skip saving"))
+                        .accessibilityHint(String(localized: "Closes without adding an entry to history"))
                     }
                     .padding(.horizontal)
                     .padding(.bottom, 20)
@@ -224,15 +228,14 @@ struct CounterView: View {
     private func registerTap() {
         guard !isCompleted else { return }
         count += 1
-        HapticManager.impact()
-        AudioManager.shared.playTap()
-
-        // VoiceOver: announce only the raw number so the blind user knows current count instantly
-        UIAccessibility.post(notification: .announcement, argument: "\(count)")
-
-        if count >= target {
-            isCompleted = true
+        if isMuted {
+            HapticManager.impact(style: .medium)
+        } else {
+            HapticManager.impact(style: .light)
+            AudioManager.shared.playTap()
         }
+        UIAccessibility.post(notification: .announcement, argument: "\(count)")
+        if count >= target { isCompleted = true }
     }
 
     private func saveDhikr() {

@@ -74,38 +74,9 @@ struct CounterView: View {
 
                 Spacer()
 
-                VStack(spacing: 20) {
-                    Text("\(count)")
-                        .font(.system(size: 110, weight: .bold, design: .rounded))
-                        .monospacedDigit()
-                        .contentTransition(.numericText(countsDown: false))
-                        .animation(.spring(duration: 0.25), value: count)
-
-                    Text("of \(target)")
-                        .font(.title2)
-                        .foregroundStyle(.secondary)
-
-                    GeometryReader { geo in
-                        ZStack(alignment: .leading) {
-                            Capsule()
-                                .fill(Color(.systemGray5))
-                                .frame(height: 10)
-                            Capsule()
-                                .fill(Color.accentColor)
-                                .frame(
-                                    width: geo.size.width * CGFloat(min(count, target)) / CGFloat(target),
-                                    height: 10
-                                )
-                                .animation(.spring(duration: 0.25), value: count)
-                        }
-                    }
-                    .frame(height: 10)
-                    .padding(.horizontal, 40)
-                    .padding(.top, 8)
+                progressRing
+                    .allowsHitTesting(false)
                     .accessibilityHidden(true)
-                }
-                .allowsHitTesting(false)
-                .accessibilityHidden(true)
 
                 Spacer()
 
@@ -115,6 +86,39 @@ struct CounterView: View {
                     .padding(.bottom, 40)
                     .allowsHitTesting(false)
                     .accessibilityHidden(true)
+            }
+        }
+    }
+
+    // MARK: - Progress ring
+
+    private var progressRing: some View {
+        let progress = target > 0 ? CGFloat(min(count, target)) / CGFloat(target) : 0
+        let ringSize: CGFloat = 260
+        let lineWidth: CGFloat = 18
+
+        return ZStack {
+            Circle()
+                .stroke(Color(.systemGray5), lineWidth: lineWidth)
+                .frame(width: ringSize, height: ringSize)
+
+            Circle()
+                .trim(from: 0, to: progress)
+                .stroke(Color.accentColor, style: StrokeStyle(lineWidth: lineWidth, lineCap: .round))
+                .frame(width: ringSize, height: ringSize)
+                .rotationEffect(.degrees(-90))
+                .animation(.spring(duration: 0.25), value: count)
+
+            VStack(spacing: 6) {
+                Text("\(count)")
+                    .font(.system(size: 80, weight: .bold, design: .rounded))
+                    .monospacedDigit()
+                    .contentTransition(.numericText(countsDown: false))
+                    .animation(.spring(duration: 0.25), value: count)
+
+                Text("of \(target)")
+                    .font(.title3)
+                    .foregroundStyle(.secondary)
             }
         }
     }

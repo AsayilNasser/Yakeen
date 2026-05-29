@@ -1,17 +1,12 @@
-//
-//  YakeenApp.swift
-//  Yakeen
-//
-//  Created by أصايل المري on 11/12/1447 AH.
-//
-
 import SwiftUI
+import SwiftData
 
 @main
 struct YakeenApp: App {
     var body: some Scene {
         WindowGroup {
             ContentView()
+                .modelContainer(for: DhikrEntry.self)
         }
     }
 }

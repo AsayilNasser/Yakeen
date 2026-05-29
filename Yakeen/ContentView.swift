@@ -1,24 +1,19 @@
-//
-//  ContentView.swift
-//  Yakeen
-//
-//  Created by أصايل المري on 11/12/1447 AH.
-//
-
 import SwiftUI
 
 struct ContentView: View {
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
-        }
-        .padding()
-    }
-}
+        TabView {
+            SetupView()
+                .tabItem {
+                    Label("Counter", systemImage: "circle.dotted.circle")
+                }
+                .accessibilityLabel("Counter tab")
 
-#Preview {
-    ContentView()
+            HistoryView()
+                .tabItem {
+                    Label("History", systemImage: "list.bullet.rectangle")
+                }
+                .accessibilityLabel("History tab")
+        }
+    }
 }

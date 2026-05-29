@@ -3,23 +3,38 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 77;
+	objectVersion = 56;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		AA00000000000000000000B1 /* YakeenApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000000C1 /* YakeenApp.swift */; };
+		AA00000000000000000000B2 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000000C2 /* ContentView.swift */; };
+		AA00000000000000000000B3 /* SetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000000C3 /* SetupView.swift */; };
+		AA00000000000000000000B4 /* CounterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000000C4 /* CounterView.swift */; };
+		AA00000000000000000000B5 /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000000C5 /* HistoryView.swift */; };
+		AA00000000000000000000B6 /* DhikrEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000000C6 /* DhikrEntry.swift */; };
+		AA00000000000000000000B7 /* AudioManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000000C7 /* AudioManager.swift */; };
+		AA00000000000000000000B8 /* HapticManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000000C8 /* HapticManager.swift */; };
+		AA00000000000000000000B9 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000000C9 /* Assets.xcassets */; };
+		AA00000000000000000000BA /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000000CA /* Preview Assets.xcassets */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
-		4E9B54152FC7B089000B04B6 /* Yakeen.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Yakeen.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA00000000000000000000C1 /* YakeenApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YakeenApp.swift; sourceTree = "<group>"; };
+		AA00000000000000000000C2 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		AA00000000000000000000C3 /* SetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SetupView.swift; sourceTree = "<group>"; };
+		AA00000000000000000000C4 /* CounterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CounterView.swift; sourceTree = "<group>"; };
+		AA00000000000000000000C5 /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+		AA00000000000000000000C6 /* DhikrEntry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DhikrEntry.swift; sourceTree = "<group>"; };
+		AA00000000000000000000C7 /* AudioManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioManager.swift; sourceTree = "<group>"; };
+		AA00000000000000000000C8 /* HapticManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticManager.swift; sourceTree = "<group>"; };
+		AA00000000000000000000C9 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AA00000000000000000000CA /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		AA00000000000000000000CB /* Yakeen.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Yakeen.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		4E9B54172FC7B089000B04B6 /* Yakeen */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = Yakeen;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
-
 /* Begin PBXFrameworksBuildPhase section */
-		4E9B54122FC7B089000B04B6 /* Frameworks */ = {
+		AA00000000000000000000D3 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -29,103 +44,132 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		4E9B540C2FC7B089000B04B6 = {
+		AA00000000000000000000E1 = {
 			isa = PBXGroup;
 			children = (
-				4E9B54172FC7B089000B04B6 /* Yakeen */,
-				4E9B54162FC7B089000B04B6 /* Products */,
+				AA00000000000000000000E2 /* Yakeen */,
+				AA00000000000000000000E3 /* Products */,
 			);
 			sourceTree = "<group>";
 		};
-		4E9B54162FC7B089000B04B6 /* Products */ = {
+		AA00000000000000000000E2 /* Yakeen */ = {
 			isa = PBXGroup;
 			children = (
-				4E9B54152FC7B089000B04B6 /* Yakeen.app */,
+				AA00000000000000000000C1 /* YakeenApp.swift */,
+				AA00000000000000000000C2 /* ContentView.swift */,
+				AA00000000000000000000C3 /* SetupView.swift */,
+				AA00000000000000000000C4 /* CounterView.swift */,
+				AA00000000000000000000C5 /* HistoryView.swift */,
+				AA00000000000000000000C6 /* DhikrEntry.swift */,
+				AA00000000000000000000C7 /* AudioManager.swift */,
+				AA00000000000000000000C8 /* HapticManager.swift */,
+				AA00000000000000000000C9 /* Assets.xcassets */,
+				AA00000000000000000000E4 /* Preview Content */,
+			);
+			path = Yakeen;
+			sourceTree = "<group>";
+		};
+		AA00000000000000000000E3 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AA00000000000000000000CB /* Yakeen.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		AA00000000000000000000E4 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				AA00000000000000000000CA /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		4E9B54142FC7B089000B04B6 /* Yakeen */ = {
+		AA00000000000000000000F1 /* Yakeen */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 4E9B54202FC7B08A000B04B6 /* Build configuration list for PBXNativeTarget "Yakeen" */;
+			buildConfigurationList = AA000000000000000000AB01 /* Build configuration list for PBXNativeTarget "Yakeen" */;
 			buildPhases = (
-				4E9B54112FC7B089000B04B6 /* Sources */,
-				4E9B54122FC7B089000B04B6 /* Frameworks */,
-				4E9B54132FC7B089000B04B6 /* Resources */,
+				AA00000000000000000000D1 /* Sources */,
+				AA00000000000000000000D2 /* Resources */,
+				AA00000000000000000000D3 /* Frameworks */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
-			fileSystemSynchronizedGroups = (
-				4E9B54172FC7B089000B04B6 /* Yakeen */,
-			);
 			name = Yakeen;
-			packageProductDependencies = (
-			);
 			productName = Yakeen;
-			productReference = 4E9B54152FC7B089000B04B6 /* Yakeen.app */;
+			productReference = AA00000000000000000000CB /* Yakeen.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		4E9B540D2FC7B089000B04B6 /* Project object */ = {
+		AA00000000000000000000A1 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
-				LastSwiftUpdateCheck = 2650;
-				LastUpgradeCheck = 2650;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
 				TargetAttributes = {
-					4E9B54142FC7B089000B04B6 = {
-						CreatedOnToolsVersion = 26.5;
+					AA00000000000000000000F1 = {
+						CreatedOnToolsVersion = 15.0;
 					};
 				};
 			};
-			buildConfigurationList = 4E9B54102FC7B089000B04B6 /* Build configuration list for PBXProject "Yakeen" */;
+			buildConfigurationList = AA000000000000000000AB02 /* Build configuration list for PBXProject "Yakeen" */;
+			compatibilityVersion = "Xcode 14.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
 				en,
 				Base,
 			);
-			mainGroup = 4E9B540C2FC7B089000B04B6;
-			minimizedProjectReferenceProxies = 1;
-			preferredProjectObjectVersion = 77;
-			productRefGroup = 4E9B54162FC7B089000B04B6 /* Products */;
+			mainGroup = AA00000000000000000000E1;
+			productRefGroup = AA00000000000000000000E3 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				4E9B54142FC7B089000B04B6 /* Yakeen */,
+				AA00000000000000000000F1 /* Yakeen */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		4E9B54132FC7B089000B04B6 /* Resources */ = {
+		AA00000000000000000000D2 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				AA00000000000000000000B9 /* Assets.xcassets in Resources */,
+				AA00000000000000000000BA /* Preview Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		4E9B54112FC7B089000B04B6 /* Sources */ = {
+		AA00000000000000000000D1 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				AA00000000000000000000B1 /* YakeenApp.swift in Sources */,
+				AA00000000000000000000B2 /* ContentView.swift in Sources */,
+				AA00000000000000000000B3 /* SetupView.swift in Sources */,
+				AA00000000000000000000B4 /* CounterView.swift in Sources */,
+				AA00000000000000000000B5 /* HistoryView.swift in Sources */,
+				AA00000000000000000000B6 /* DhikrEntry.swift in Sources */,
+				AA00000000000000000000B7 /* AudioManager.swift in Sources */,
+				AA00000000000000000000B8 /* HapticManager.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin XCBuildConfiguration section */
-		4E9B541E2FC7B08A000B04B6 /* Debug */ = {
+		AA000000000000000000AA01 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -160,7 +204,6 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = dwarf;
-				DEVELOPMENT_TEAM = A4T5M6RKUT;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
@@ -178,8 +221,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
-				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -189,13 +231,12 @@
 			};
 			name = Debug;
 		};
-		4E9B541F2FC7B08A000B04B6 /* Release */ = {
+		AA000000000000000000AA02 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
 				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
 				CLANG_ANALYZER_NONNULL = YES;
-				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
 				CLANG_ENABLE_MODULES = YES;
 				CLANG_ENABLE_OBJC_ARC = YES;
@@ -224,7 +265,6 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
-				DEVELOPMENT_TEAM = A4T5M6RKUT;
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
@@ -236,9 +276,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
-				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
-				MTL_ENABLE_DEBUG_INFO = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
 				SWIFT_COMPILATION_MODE = wholemodule;
@@ -246,92 +284,84 @@
 			};
 			name = Release;
 		};
-		4E9B54212FC7B08A000B04B6 /* Debug */ = {
+		AA000000000000000000AA03 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Yakeen/Preview Content\"";
 				DEVELOPMENT_TEAM = A4T5M6RKUT;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.asayil.Yakeen;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yakeen.dhikr;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Debug;
 		};
-		4E9B54222FC7B08A000B04B6 /* Release */ = {
+		AA000000000000000000AA04 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Yakeen/Preview Content\"";
 				DEVELOPMENT_TEAM = A4T5M6RKUT;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.asayil.Yakeen;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yakeen.dhikr;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Release;
 		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		4E9B54102FC7B089000B04B6 /* Build configuration list for PBXProject "Yakeen" */ = {
+		AA000000000000000000AB01 /* Build configuration list for PBXNativeTarget "Yakeen" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				4E9B541E2FC7B08A000B04B6 /* Debug */,
-				4E9B541F2FC7B08A000B04B6 /* Release */,
+				AA000000000000000000AA03 /* Debug */,
+				AA000000000000000000AA04 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		4E9B54202FC7B08A000B04B6 /* Build configuration list for PBXNativeTarget "Yakeen" */ = {
+		AA000000000000000000AB02 /* Build configuration list for PBXProject "Yakeen" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				4E9B54212FC7B08A000B04B6 /* Debug */,
-				4E9B54222FC7B08A000B04B6 /* Release */,
+				AA000000000000000000AA01 /* Debug */,
+				AA000000000000000000AA02 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
 	};
-	rootObject = 4E9B540D2FC7B089000B04B6 /* Project object */;
+	rootObject = AA00000000000000000000A1 /* Project object */;
 }
